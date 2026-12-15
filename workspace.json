@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-16T17:51:32.861Z",
+  "generatedAtEpochMs": 1797443492861,
+  "generator": {
+    "name": "Code Janitor",
+    "feature": "workspace-memory"
+  },
+  "handoffGuidance": [
+    "Read graphify-out/GRAPH_REPORT.md first for architecture and dependency questions.",
+    "Use workspace.json for machine-readable repo context before scanning broad parts of the repository.",
+    "Use graphify-out/WORKSPACE_MEMORY.md and workspacememory.md for human-readable handoff notes, recent changes, and Git-aware status."
+  ],
+  "workspace": {
+    "name": "Tree Cutting Detection With Telegram Notifications",
+    "root": "d:\\Engineering Projects\\Tree Cutting Detection With Telegram Notifications",
+    "activeFile": "sketch_dec14a/sketch_dec14a.ino",
+    "refreshReason": "startup",
+    "outputFiles": {
+      "markdown": "graphify-out/WORKSPACE_MEMORY.md",
+      "markdownMirror": "workspacememory.md",
+      "structuredManifest": "workspace.json"
+    },
+    "suggestedStartingPoints": [
+      "sketch_dec14a/sketch_dec14a.ino",
+      "README.md"
+    ],
+    "stats": {
+      "totalFiles": 12,
+      "topLevelAreas": [
+        {
+          "name": "[root]",
+          "count": 11
+        },
+        {
+          "name": "sketch_dec14a",
+          "count": 1
+        }
+      ],
+      "primaryFileTypes": [
+        {
+          "name": ".wav",
+          "count": 7
+        },
+        {
+          "name": ".flac",
+          "count": 2
+        },
+        {
+          "name": ".ino",
+          "count": 1
+        },
+        {
+          "name": ".m4a",
+          "count": 1
+        },
+        {
+          "name": ".md",
+          "count": 1
+        }
+      ],
+      "keyFiles": [
+        "README.md"
+      ],
+      "fileInventory": [
+        {
+          "path": "185580__lonemonk__chainsaw-start-attempts.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "210097__yuval__living-room-1500.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "431741__stefan021__chainsaw-start-cut-and-idle.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "453259__kyles__chainsaw-start-and-idle.flac",
+          "topLevelArea": "[root]",
+          "extension": ".flac",
+          "isKeyFile": false
+        },
+        {
+          "path": "453260__kyles__chainsaw-start-and-saw-nearby.flac",
+          "topLevelArea": "[root]",
+          "extension": ".flac",
+          "isKeyFile": false
+        },
+        {
+          "path": "535352__rutgermuller__tree-chainsawed-drops.m4a",
+          "topLevelArea": "[root]",
+          "extension": ".m4a",
+          "isKeyFile": false
+        },
+        {
+          "path": "595765__druki__chainsaw-stihl-msa-200-c.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "609205__szegvari__cratures-crowd-robots-sci-fi-talk-voice-fantasy-mini-party-little-atmo-soundscape-surround.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "788451__klankbeeld__room-tone-empty-church-in-village-bokhoven-357-pm-241220_0967.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "810392__wrinkledsack__small-chainsaw-4.wav",
+          "topLevelArea": "[root]",
+          "extension": ".wav",
+          "isKeyFile": false
+        },
+        {
+          "path": "README.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
+          "isKeyFile": true
+        },
+        {
+          "path": "sketch_dec14a/sketch_dec14a.ino",
+          "topLevelArea": "sketch_dec14a",
+          "extension": ".ino",
+          "isKeyFile": false
+        }
+      ]
+    }
+  },
+  "package": {
+    "available": false,
+    "error": "package.json was not found."
+  },
+  "currentStack": {
+    "lastActivityAt": "",
+    "trackedChangeCount": 0,
+    "trackedFileSnapshotCount": 0,
+    "changeTypeCounts": {
+      "save": 0,
+      "create": 0,
+      "delete": 0,
+      "rename": 0
+    }
+  },
+  "trackedSnapshots": [],
+  "recentChanges": [],
+  "hotFiles": [],
+  "git": {
+    "available": true,
+    "branch": "main",
+    "headSummary": "2026-12-15 dd29629 first commit",
+    "statusSummary": "",
+    "changedFileCount": 0,
+    "statusLines": [],
+    "error": ""
+  },
+  "github": {
+    "available": false,
+    "summary": "GitHub API request failed with 409. Git Repository is empty."
+  },
+  "graphify": {
+    "reportAvailable": false,
+    "graphAvailable": false,
+    "reportPath": "",
+    "graphPath": "",
+    "highlights": ""
+  },
+  "projectPlanner": null,
+  "agentNotes": [
+    "For recent repo changes, check recentChanges, trackedSnapshots, hotFiles, and git.",
+    "For architecture questions, combine graphify highlights with the Graphify report.",
+    "For machine-readable repo context, prefer this workspace.json manifest before broad repo scans."
+  ]
+}
