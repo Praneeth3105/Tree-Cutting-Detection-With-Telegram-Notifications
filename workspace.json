@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T17:51:32.861Z",
-  "generatedAtEpochMs": 1797443492861,
+  "generatedAt": "2026-12-18T12:10:32.168Z",
+  "generatedAtEpochMs": 1797595832168,
   "generator": {
     "name": "Code Janitor",
     "feature": "workspace-memory"
@@ -14,7 +14,7 @@
   "workspace": {
     "name": "Tree Cutting Detection With Telegram Notifications",
     "root": "d:\\Engineering Projects\\Tree Cutting Detection With Telegram Notifications",
-    "activeFile": "sketch_dec14a/sketch_dec14a.ino",
+    "activeFile": null,
     "refreshReason": "startup",
     "outputFiles": {
       "markdown": "graphify-out/WORKSPACE_MEMORY.md",
@@ -22,15 +22,15 @@
       "structuredManifest": "workspace.json"
     },
     "suggestedStartingPoints": [
-      "sketch_dec14a/sketch_dec14a.ino",
+      ".gitignore",
       "README.md"
     ],
     "stats": {
-      "totalFiles": 12,
+      "totalFiles": 16,
       "topLevelAreas": [
         {
           "name": "[root]",
-          "count": 11
+          "count": 15
         },
         {
           "name": "sketch_dec14a",
@@ -47,7 +47,15 @@
           "count": 2
         },
         {
+          "name": ".md",
+          "count": 2
+        },
+        {
           "name": ".ino",
+          "count": 1
+        },
+        {
+          "name": ".json",
           "count": 1
         },
         {
@@ -55,14 +63,25 @@
           "count": 1
         },
         {
-          "name": ".md",
+          "name": ".zip",
+          "count": 1
+        },
+        {
+          "name": "[no extension]",
           "count": 1
         }
       ],
       "keyFiles": [
+        ".gitignore",
         "README.md"
       ],
       "fileInventory": [
+        {
+          "path": ".gitignore",
+          "topLevelArea": "[root]",
+          "extension": "[no extension]",
+          "isKeyFile": true
+        },
         {
           "path": "185580__lonemonk__chainsaw-start-attempts.wav",
           "topLevelArea": "[root]",
@@ -124,6 +143,12 @@
           "isKeyFile": false
         },
         {
+          "path": "Forest_Tree_Cutting_Detection.zip.zip",
+          "topLevelArea": "[root]",
+          "extension": ".zip",
+          "isKeyFile": false
+        },
+        {
           "path": "README.md",
           "topLevelArea": "[root]",
           "extension": ".md",
@@ -133,6 +158,18 @@
           "path": "sketch_dec14a/sketch_dec14a.ino",
           "topLevelArea": "sketch_dec14a",
           "extension": ".ino",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspace.json",
+          "topLevelArea": "[root]",
+          "extension": ".json",
+          "isKeyFile": false
+        },
+        {
+          "path": "workspacememory.md",
+          "topLevelArea": "[root]",
+          "extension": ".md",
           "isKeyFile": false
         }
       ]
@@ -159,15 +196,19 @@
   "git": {
     "available": true,
     "branch": "main",
-    "headSummary": "2026-12-15 dd29629 first commit",
-    "statusSummary": "",
-    "changedFileCount": 0,
-    "statusLines": [],
+    "headSummary": "2026-12-18 63f49a9 1",
+    "statusSummary": "3 modifieds",
+    "changedFileCount": 3,
+    "statusLines": [
+      "M graphify-out/WORKSPACE_MEMORY.md",
+      "M workspace.json",
+      "M workspacememory.md"
+    ],
     "error": ""
   },
   "github": {
-    "available": false,
-    "summary": "GitHub API request failed with 409. Git Repository is empty."
+    "available": true,
+    "summary": "GitHub Repository: Praneeth3105/Tree-Cutting-Detection-With-Telegram-Notifications\nVisibility: public | Default branch: main\nStars: 0 | Forks: 0 | Open issues: 0\n\nLatest commit on main:\n- 4f2ad50 by Praneeth3105 on 2026-12-15\n  first commit\n\nURL: https://github.com/Praneeth3105/Tree-Cutting-Detection-With-Telegram-Notifications"
   },
   "graphify": {
     "reportAvailable": false,
