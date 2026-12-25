@@ -15,15 +15,15 @@
 // WIFI CONFIGURATION
 // ========================================
 
-const char* WIFI_SSID = "OnePlus Nord CE 2 Lite 5G";
-const char* WIFI_PASSWORD = "AKTM@2231";
+const char* WIFI_SSID = "";
+const char* WIFI_PASSWORD = "";
 
 // ========================================
 // TELEGRAM CONFIGURATION
 // ========================================
 
-#define BOT_TOKEN "9187398551:AAEtbtVKarlvvplK4XfA4rgr5rKxhfQdLQM"
-#define CHAT_ID "5894540112"
+#define BOT_TOKEN ""
+#define CHAT_ID ""
 
 WiFiClientSecure secured_client;
 
